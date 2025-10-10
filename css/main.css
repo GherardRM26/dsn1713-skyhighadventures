@@ -1,0 +1,13 @@
+#hero {
+  background-image: url(../images/sam-schooler-sky-image-unsplash.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: black;
+  opacity: 0.9;
+}
+
+
+#hero .d-flex {
+  height: 70vh;
+}
